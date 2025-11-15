@@ -1,0 +1,7 @@
+5 API
+
+1. return all Animals data(10 Animals)
+2. Return 10 zoo data
+3. sign up API  (GET Request) you should send e mail and password
+and compare with admin@gmail.com password = adminN@123
+4.Book ticket:user send(name, number_of_person,email) add to the array

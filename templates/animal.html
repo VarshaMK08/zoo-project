@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{title}}</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f4f8;
+            color: #333;
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            max-width: 600px;
+            margin: 40px auto;
+            background-color: #fff;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+
+        .image-container {
+            text-align: center;
+            background-color: #e0e7ff;
+            padding: 20px;
+        }
+
+        .image-container img {
+            max-width: 100%;
+            border-radius: 10px;
+        }
+
+        .content {
+            padding: 20px;
+        }
+
+        .content h2 {
+            margin-top: 0;
+            color: #2c3e50;
+            text-align: center;
+        }
+
+        .content p {
+            line-height: 1.6;
+            margin: 10px 0;
+        }
+
+        .label {
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="image-container">
+            <img src="{{image}}" alt="{{title}}">
+        </div>
+        <div class="content">
+            <h2>{{title}}</h2>
+            <p><span class="label">Description:</span> {{description}}</p>
+            <p><span class="label">Age:</span> {{age}}</p>
+            <p><span class="label">Place:</span> {{place}}</p>
+            <p><span class="label">Food:</span> {{food}}</p>
+            <p><span class="label">Donated By:</span> {{donated_by}}</p>
+            <p><span class="label">Care Taker:</span> {{care_taker}}</p>
+        </div>
+    </div>
+</body>
+</html>
